@@ -22,18 +22,6 @@
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mamidalasandeep&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mamidalasandeep&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamidalasandeep&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
 ### 🔭 Currently Working On
 - 🚀 Ziplyt (Product & Tech)  
 - 📱 Flutter apps with backend systems  
@@ -41,15 +29,10 @@
 
 ---
 
-### 📫 Connect With Me
-<p align="left">
-  <a href="https://linkedin.com/in/sandeepmamidala" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://mamidalasandeep.vercel.app" target="_blank">
-    <img src="https://skillicons.dev/icons?i=vercel" />
-  </a>
-</p>
+### 📫 Reach Me At
+- 🌐 Portfolio: https://mamidalasandeep.vercel.app  
+- 💼 LinkedIn: https://linkedin.com/in/sandeepmamidala  
+- 📧 Email: mamidalasandeep5@gmail.com  
 
 ---
 
