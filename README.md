@@ -1,16 +1,38 @@
-## Hi there 👋
+👋 Hi, I’m Sandeep (Sandy)
 
-<!--
-**saxdy7/saxdy7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 What I do
+I’m a developer & product-focused creator who builds real-world tech products with clean UI, scalable logic, and impact-driven ideas.
 
-Here are some ideas to get you started:
+🛠 What I’m into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Full-stack development (Web & Mobile)
+
+UI/UX, animations & modern design
+
+Product building, hackathons & startups
+
+Automation, cloud & APIs
+
+⚙️ Tools & Tech I use
+
+Frontend: React, Next.js, Flutter, Tailwind CSS
+
+Backend: Node.js, NestJS, PostgreSQL, MongoDB
+
+Others: Git, Firebase, AWS, Framer Motion
+
+🔭 Currently working on
+
+Building & scaling Ziplyt (smart worker booking platform)
+
+Flutter apps + backend systems
+
+Improving system design & cloud skills
+
+📫 Reach me at
+
+Portfolio: https://mamidalasandeep.vercel.app
+
+LinkedIn: https://linkedin.com/in/sandeepmamidala
+
+Email: mamidalasandeep5@gmail.com
